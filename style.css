@@ -1,0 +1,68 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.light-off{
+    width: 100%;
+    height: 100vh;
+    background: #555;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1em;
+    flex-direction: column;
+}
+.light-off i{
+    font-size: 3em;
+    color: black;
+    transition: all ease-in 0.5s;
+}
+.light-off button{
+    width: 80px;
+    height: 40px;
+    font-weight: bold;
+    cursor: pointer;
+    background: transparent;
+    outline: none;
+    border: 1px solid black;
+    border-radius: 5px;
+    color: black;
+    transition: all ease-in 0.5s;
+
+}
+button:active{
+    scale: 0.92;
+}
+.light-on{
+    width: 100%;
+    height: 100vh;
+    background: rgba(232, 231, 229, 0.963);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1em;
+    flex-direction: column;
+}
+.light-on i{
+    font-size: 3em;
+    color: black;
+    transition: all ease-in 0.5s;
+    filter: drop-shadow(0px -15px 15px rgba(255, 255, 0, 0.937));
+}
+.light-on button{
+    width: 80px;
+    height: 40px;
+    font-weight: bold;
+    cursor: pointer;
+    background: white;
+    outline: none;
+    border: 1px solid black;
+    border-radius: 5px;
+    color: black;
+    transition: all ease-in 0.5s;
+
+}
+button:active{
+    scale: 0.92;
+}
